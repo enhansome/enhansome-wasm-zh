@@ -19,7 +19,7 @@
             "open_issues": 164,
             "owner": "mbasso",
             "repo": "awesome-wasm",
-            "stars": 9692,
+            "stars": 9694,
             "topics": [
               "awesome",
               "awesome-list",
@@ -56,7 +56,7 @@
             "open_issues": 108,
             "owner": "WebAssembly",
             "repo": "spec",
-            "stars": 3479,
+            "stars": 3481,
             "topics": [
               "specification"
             ]
@@ -342,10 +342,10 @@
             "language": "Go",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T18:16:26Z",
-            "open_issues": 9966,
+            "open_issues": 9951,
             "owner": "golang",
             "repo": "go",
-            "stars": 139837,
+            "stars": 139840,
             "topics": [
               "go",
               "golang",
@@ -389,10 +389,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T19:16:42Z",
-            "open_issues": 194,
+            "open_issues": 196,
             "owner": "konsoletyper",
             "repo": "teavm",
-            "stars": 3149,
+            "stars": 3150,
             "topics": [
               "aot",
               "java",
@@ -415,7 +415,7 @@
             "id": 85615363,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-21T18:27:14Z",
+            "last_commit": "2026-11-28T15:49:04Z",
             "open_issues": 22,
             "owner": "i-net-software",
             "repo": "JWebAssembly",
@@ -550,7 +550,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:09:05.334Z",
+    "last_updated": "2026-11-28T19:56:09.341Z",
     "original_repository_info": {
       "archived": false,
       "description": "WebAssembly(wasm)资源精选",

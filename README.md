@@ -33,13 +33,13 @@
 
 ## 其它awesome
 
-* <https://github.com/mbasso/awesome-wasm> ⭐ 9,692 | 🐛 164 | 📅 2026-10-09
+* <https://github.com/mbasso/awesome-wasm> ⭐ 9,694 | 🐛 164 | 📅 2026-10-09
 
 ***
 
 ## 官方参考
 
-1. <https://github.com/WebAssembly/spec/issues> ⭐ 3,479 | 🐛 108 | 🌐 WebAssembly | 📅 2026-11-26
+1. <https://github.com/WebAssembly/spec/issues> ⭐ 3,481 | 🐛 108 | 🌐 WebAssembly | 📅 2026-11-26
 2. <https://webassembly.org>
 3. <https://www.w3.org/TR/wasm-core-1>
 4. <https://www.w3.org/TR/wasm-js-api-1>
@@ -117,15 +117,15 @@
 
 **Go**
 
-* <https://github.com/golang/go/wiki/WebAssembly> ⭐ 139,837 | 🐛 9,966 | 🌐 Go | 📅 2026-11-27
+* <https://github.com/golang/go/wiki/WebAssembly> ⭐ 139,840 | 🐛 9,951 | 🌐 Go | 📅 2026-11-27
 * <https://github.com/dave/wasmgo> ⭐ 145 | 🐛 4 | 🌐 Go | 📅 2023-03-07
 * [Getting started into Go and WebAssembly](https://medium.com/@sendilkumarn/getting-started-into-go-and-webassembly-8491b133a616)
 * <https://tip.golang.org/pkg/syscall/js/>
 
 **Java & Kotlin**
 
-* <https://github.com/konsoletyper/teavm> ⭐ 3,149 | 🐛 194 | 🌐 Java | 📅 2026-11-27
-* <https://github.com/i-net-software/JWebAssembly> ⭐ 1,057 | 🐛 22 | 🌐 Java | 📅 2026-11-21
+* <https://github.com/konsoletyper/teavm> ⭐ 3,150 | 🐛 196 | 🌐 Java | 📅 2026-11-27
+* <https://github.com/i-net-software/JWebAssembly> ⭐ 1,057 | 🐛 22 | 🌐 Java | 📅 2026-11-28
 * <https://superkotlin.com/kotlin-and-webassembly/>
 
 **Rust**
@@ -184,4 +184,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

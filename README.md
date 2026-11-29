@@ -33,13 +33,13 @@
 
 ## 其它awesome
 
-* <https://github.com/mbasso/awesome-wasm> ⭐ 9,694 | 🐛 164 | 📅 2026-10-09
+* <https://github.com/mbasso/awesome-wasm> ⭐ 9,695 | 🐛 166 | 📅 2026-10-09
 
 ***
 
 ## 官方参考
 
-1. <https://github.com/WebAssembly/spec/issues> ⭐ 3,481 | 🐛 108 | 🌐 WebAssembly | 📅 2026-11-26
+1. <https://github.com/WebAssembly/spec/issues> ⭐ 3,482 | 🐛 108 | 🌐 WebAssembly | 📅 2026-11-26
 2. <https://webassembly.org>
 3. <https://www.w3.org/TR/wasm-core-1>
 4. <https://www.w3.org/TR/wasm-js-api-1>
@@ -107,7 +107,7 @@
 
 **AssemblyScript**
 
-* <https://github.com/AssemblyScript/assemblyscript> ⭐ 18,043 | 🐛 219 | 🌐 WebAssembly | 📅 2026-10-18
+* <https://github.com/AssemblyScript/assemblyscript> ⭐ 18,045 | 🐛 217 | 🌐 WebAssembly | 📅 2026-11-29
 
 **C/C++/D**
 
@@ -117,14 +117,14 @@
 
 **Go**
 
-* <https://github.com/golang/go/wiki/WebAssembly> ⭐ 139,840 | 🐛 9,951 | 🌐 Go | 📅 2026-11-27
+* <https://github.com/golang/go/wiki/WebAssembly> ⭐ 139,942 | 🐛 9,965 | 🌐 Go | 📅 2026-11-27
 * <https://github.com/dave/wasmgo> ⭐ 145 | 🐛 4 | 🌐 Go | 📅 2023-03-07
 * [Getting started into Go and WebAssembly](https://medium.com/@sendilkumarn/getting-started-into-go-and-webassembly-8491b133a616)
 * <https://tip.golang.org/pkg/syscall/js/>
 
 **Java & Kotlin**
 
-* <https://github.com/konsoletyper/teavm> ⭐ 3,150 | 🐛 196 | 🌐 Java | 📅 2026-11-27
+* <https://github.com/konsoletyper/teavm> ⭐ 3,150 | 🐛 190 | 🌐 Java | 📅 2026-11-29
 * <https://github.com/i-net-software/JWebAssembly> ⭐ 1,057 | 🐛 22 | 🌐 Java | 📅 2026-11-28
 * <https://superkotlin.com/kotlin-and-webassembly/>
 
@@ -136,7 +136,7 @@
 
 **More**
 
-* <https://github.com/appcypher/awesome-wasm-langs> ⭐ 4,455 | 🐛 21 | 📅 2026-05-22
+* <https://github.com/appcypher/awesome-wasm-langs> ⭐ 4,455 | 🐛 22 | 📅 2026-05-22
 
 ***
 
@@ -184,4 +184,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
